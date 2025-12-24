@@ -10,11 +10,11 @@ const Home: React.FC = () => {
       <section className="relative h-[65vh] md:h-[75vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1920" 
+            src="https://menu.itlu.us/_next/static/media/about_1_1.d5e3186b.png" 
             alt="ITLU Store Front" 
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/40 backdrop-blur-[1px]"></div>
+          <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
         </div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center">
